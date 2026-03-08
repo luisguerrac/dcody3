@@ -1,0 +1,5 @@
+{
+  "name": "DIDACTILY cody",
+  "description": "An interactive web application that uses Gemini to generate educational simulations on any topic. Users can input a subject, and the app creates a drag-and-drop simulation to explain the concept visually and interactively.",
+  "requestFramePermissions": []
+}
